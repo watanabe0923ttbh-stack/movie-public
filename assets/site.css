@@ -1,0 +1,33 @@
+:root {
+  color-scheme: dark;
+  color: #f4ead9;
+  background: #141217;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  background: radial-gradient(ellipse at 50% 20%, #3a281c, transparent 70%);
+}
+
+main {
+  box-sizing: border-box;
+  max-width: 64rem;
+  padding: clamp(1.25rem, 6vw, 5rem);
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font: 600 clamp(2rem, 7.5vw, 5rem)/1.08 Georgia, serif;
+  text-wrap: balance;
+}
+
+p {
+  margin: 1.5rem 0 0;
+  line-height: 1.7;
+  color: #e7ccad;
+}
